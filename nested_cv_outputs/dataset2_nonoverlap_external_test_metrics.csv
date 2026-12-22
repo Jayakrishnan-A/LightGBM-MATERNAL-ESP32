@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,Sensitivity,Specificity,F1,ROC_AUC,TN,FP,FN,TP,Dataset,N,Threshold,Selected_Alpha,Selected_Beta,Augmentation_Percent,Num_Estimators,Overlap_Removed,Inference_Time_ms_per_sample,Inference_Time_Total_seconds,Model_Size_MB
+0.7956521739130434,0.6022727272727273,0.8153846153846154,0.8153846153846154,0.7878787878787878,0.6928104575163399,0.8786013986013986,130,35,12,53,Dataset 2 non-overlapping external test,230,0.5,3.0,2.0,50,200,110,1.1812791294094336,0.27169419976416975,0.6473026275634766
